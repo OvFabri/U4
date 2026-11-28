@@ -1,0 +1,12 @@
+Comprobación manual de la ruta incluida en requests.http
+
+Comando: curl -i http://localhost:8080/api/v1/saludo
+Resultado:
+HTTP/1.1 200
+Content-Type: application/json
+
+{"mensaje":"Hola backend"}
+
+La aplicación inició en el puerto 8080. Al detenerla de forma ordenada, Spring registró:
+- Cierre ordenado de Tomcat completado.
+- Cierre del bean de demostración.
